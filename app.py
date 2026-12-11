@@ -57,6 +57,7 @@ product = st.sidebar.selectbox(
 )
 
 quantity = st.sidebar.number_input
+unit_price = menu[product]
 # TODO 4 - Step 6: Calculate unit_price, subtotal and discounted_subtotal.
 # Call your functions. Calculate discount_amount, delivery_fee and total.
 # Pickup costs 0; Delivery uses shipping_fee(subtotal).
