@@ -77,6 +77,15 @@ if fulfillment == "Pickup":
     delivery_fee = 0.0
 else:
     delivery_fee = shipping_fee(subtotal)
+    
+unit_price = menu[product]
+subtotal = unit_price * quantity
+
+discounted_subtotal = apply_discount(subtotal)
+
+discount_amount = round(subtotal - discounted_subtotal, 2)
+
+
 total = round(discounted_subtotal + delivery_fee, 2)
 
 # TODO 6 - Step 8: Build and display the menu table from the menu dictionary.
