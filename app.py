@@ -1,4 +1,6 @@
-# CIS 211 Lab 5 - Bright Bakery Interactive Order Calculator
+if subtotal >= 50.00:
+        return subtotal * 0.90
+    return subtotal# CIS 211 Lab 5 - Bright Bakery Interactive Order Calculator
 # Complete the TODO sections using the Lab 5 instructions.
 # Add at least THREE explanatory comments of your own.
 
@@ -21,12 +23,18 @@ sample_sales = {
 
 def apply_discount(subtotal):
     """Return the remaining item subtotal after any eligible discount."""
+    if subtotal >= 50.00:
+        return subtotal * 0.90
+    return subtotal
     # TODO 1: Follow Step 4. Replace pass with your calculation and return.
     pass
 
 
 def shipping_fee(subtotal):
     """Return the Delivery fee, using the ORIGINAL item subtotal."""
+    if subtotal >= 35.00:
+        return 0.00
+    return 5.99
     # TODO 2: Follow Step 4. Replace pass with your decision and return.
     pass
 
