@@ -78,8 +78,6 @@ if fulfillment == "Pickup":
 else:
     delivery_fee = shipping_fee(subtotal)
 
-total = round(discounted_subtotal + delivery_fee, 2)
-
 # TODO 6 - Step 8: Build and display the menu table from the menu dictionary.
 # Add a clearly labeled fictional sample-sales chart controlled by show_chart.
 
