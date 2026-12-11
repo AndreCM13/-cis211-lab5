@@ -114,6 +114,17 @@ if show_chart:
         x=None
     )
 
+if st.button("Check Quote"):
+    if not customer_name.strip():
+        st.warning("Please enter your name or nickname before checking your quote.")
+    else:
+        st.success(f"Quote checked successfully for {customer_name.strip()}!")
+
+        st.info(
+            "This is a price estimate only. "
+            "No order has been saved, submitted, or paid for."
+        )
+
 # TODO 7 - Step 9: Add a Check quote button.
 # Warn if customer_name is blank or spaces only. Otherwise show a check message.
 # Do not claim that an order was saved, submitted or paid for.
