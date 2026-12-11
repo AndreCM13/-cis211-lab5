@@ -68,6 +68,11 @@ st.write("Items after discount for 50.00:", apply_discount(50.00))
 # TODO 5 - Step 7: Show the quote in two columns with dollars to 2 decimals.
 # Include product, quantity, unit price, fulfillment, subtotal, discount,
 # delivery fee and final total. Keep this outside the button block.
+fulfillment = st.sidebar.selectbox(
+    "Fulfillment",
+    options=["Pickup", "Delivery"]
+)
+
 if fulfillment == "Pickup":
     delivery_fee = 0.0
 else:
