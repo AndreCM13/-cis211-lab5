@@ -87,12 +87,6 @@ with col1:
     st.write("Fulfillment:", fulfillment)
 
 
-with col2:
-    st.subheader("Price Breakdown")
-    st.write("Discount:", f"${discount_amount:.2f}")
-    st.write("Delivery Fee:", f"${delivery_fee:.2f}")
-    st.write("Final Total:", f"${total:.2f}")
-
 fulfillment = st.sidebar.selectbox(
     "Fulfillment",
     options=["Pickup", "Delivery"]
