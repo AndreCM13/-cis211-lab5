@@ -1,6 +1,6 @@
 if subtotal >= 50.00:
         return subtotal * 0.90
-    l# CIS 211 Lab 5 - Bright Bakery Interactive Order Calculator
+    # CIS 211 Lab 5 - Bright Bakery Interactive Order Calculator
 # Complete the TODO sections using the Lab 5 instructions.
 # Add at least THREE explanatory comments of your own.
 
