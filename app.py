@@ -87,11 +87,6 @@ with col1:
     st.write("Fulfillment:", fulfillment)
 
 
-fulfillment = st.sidebar.selectbox(
-    "Fulfillment",
-    options=["Pickup", "Delivery"]
-)
-
 if fulfillment == "Pickup":
     delivery_fee = 0.0
 else:
