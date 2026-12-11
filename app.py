@@ -89,7 +89,7 @@ with col1:
 
 with col2:
     st.subheader("Price Breakdown")
-    st.write("Subtotal:", f"${subtotal:.2f}")
+    st.write("Sub_total:", f"${subtotal:.2f}")
     st.write("Discount:", f"${discount_amount:.2f}")
     st.write("Delivery Fee:", f"${delivery_fee:.2f}")
     st.write("Final Total:", f"${total:.2f}")
