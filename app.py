@@ -87,11 +87,27 @@ with col1:
     st.write("Fulfillment:", fulfillment)
 
 
-
-
 # TODO 6 - Step 8: Build and display the menu table from the menu dictionary.
 # Add a clearly labeled fictional sample-sales chart controlled by show_chart.
+st.header("Bakery Menu")
 
+menu_table = {
+    "Product": list(menu.keys()),
+    "Price": [f"${price:.2f}" for price in menu.values()]
+}
+
+st.table(menu_table)
+
+if show_chart:
+    st.header("Fictional Sample Sales Chart")
+    st.caption("These are sample figures for classroom practice only.")
+
+    st.bar_chart(
+        {
+            "Units Sold": sample_sales["Units sold"]
+        },
+        x=None
+    )
 
 # TODO 7 - Step 9: Add a Check quote button.
 # Warn if customer_name is blank or spaces only. Otherwise show a check message.
