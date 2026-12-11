@@ -98,6 +98,11 @@ menu_table = {
 
 st.table(menu_table)
 
+show_chart = st.sidebar.checkbox(
+    "Show sample sales chart",
+    value=True
+)
+
 if show_chart:
     st.header("Fictional Sample Sales Chart")
     st.caption("These are sample figures for classroom practice only.")
