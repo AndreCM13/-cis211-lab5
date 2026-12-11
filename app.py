@@ -128,6 +128,9 @@ if st.button("Check Quote"):
 # TODO 7 - Step 9: Add a Check quote button.
 # Warn if customer_name is blank or spaces only. Otherwise show a check message.
 # Do not claim that an order was saved, submitted or paid for.
+#Might be the most challenging assignment you put out
+#I couldn't find away to put the other column on the page
+#Pickup and Delivery was kinda of difficult
 
 
 # TODO 8: Test, add your own comments and remove the starter info message.
