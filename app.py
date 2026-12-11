@@ -87,10 +87,7 @@ with col1:
     st.write("Fulfillment:", fulfillment)
 
 
-if fulfillment == "Pickup":
-    delivery_fee = 0.0
-else:
-    delivery_fee = shipping_fee(subtotal)
+
 
 # TODO 6 - Step 8: Build and display the menu table from the menu dictionary.
 # Add a clearly labeled fictional sample-sales chart controlled by show_chart.
