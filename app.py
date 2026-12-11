@@ -89,7 +89,7 @@ with col1:
 
 if fulfillment == "Pickup":
     delivery_fee = 0.0
-if:
+else:
     delivery_fee = shipping_fee(subtotal)
 
 # TODO 6 - Step 8: Build and display the menu table from the menu dictionary.
