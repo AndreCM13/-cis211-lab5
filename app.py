@@ -69,7 +69,6 @@ st.write("Items after discount for 50.00:", apply_discount(50.00))
 # Include product, quantity, unit price, fulfillment, subtotal, discount,
 # delivery fee and final total. Keep this outside the button block.
 unit_price = menu[product]
-subtotal = unit_price * quantity
 discounted_subtotal = apply_discount(subtotal)
 discount_amount = round(subtotal - discounted_subtotal, 2)
 if dev == "Pickup":
