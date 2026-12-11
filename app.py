@@ -75,7 +75,7 @@ col1, col2 = st.columns(2)
 with col1:
     st.subheader("Order Details")
     st.write("Product:", product.title())
-    st.write("Quantity:", quantity)
+    st.write("Quantity:", quantity.title)
     st.write("Unit Price:", f"${unit_price:.2f}")
     st.write("Fulfillment:", fulfillment)
 
