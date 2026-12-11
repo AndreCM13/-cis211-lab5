@@ -79,7 +79,7 @@ else:
     delivery_fee = shipping_fee(subtotal)
     
 unit_price = menu[product]
-subtotal = unit_price * quantity
+
 
 discounted_subtotal = apply_discount(subtotal)
 
