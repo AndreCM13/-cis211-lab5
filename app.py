@@ -47,16 +47,38 @@ st.info("Starter file loaded. Complete the TODO sections before submitting.")
 # Collect customer_name, product, quantity, fulfillment and show_chart.
 # Keep quantity an integer from 1 through 30.
 
+customer_name = st.sidebar.text_input(
+    "Customer name",
+    value=""
+)
+st.sidebar.header("Customer Order Details")
+
+product = st.sidebar.selectbox(
+    "Choose a product",
+    list(menu.keys())
+)
 
 # TODO 4 - Step 6: Calculate unit_price, subtotal and discounted_subtotal.
 # Call your functions. Calculate discount_amount, delivery_fee and total.
 # Pickup costs 0; Delivery uses shipping_fee(subtotal).
 
+st.write("Delivery for 34.99:", shipping_fee(34.99))
+st.write("Delivery for 35.00:", shipping_fee(35.00))
+st.write("Items after discount for 49.99:", apply_discount(49.99))
+st.write("Items after discount for 50.00:", apply_discount(50.00))
 
 # TODO 5 - Step 7: Show the quote in two columns with dollars to 2 decimals.
 # Include product, quantity, unit price, fulfillment, subtotal, discount,
 # delivery fee and final total. Keep this outside the button block.
-
+unit_price = menu[product]
+subtotal = unit_price * quantity
+discounted_subtotal = apply_discount(subtotal)
+discount_amount = round(subtotal - discounted_subtotal, 2)
+if dev == "Pickup":
+    delivery_fee = 0.0
+else:
+    delivery_fee = shipping_fee(subtotal)
+total = round(discounted_subtotal + delivery_fee, 2)
 
 # TODO 6 - Step 8: Build and display the menu table from the menu dictionary.
 # Add a clearly labeled fictional sample-sales chart controlled by show_chart.
