@@ -68,6 +68,25 @@ st.write("Items after discount for 50.00:", apply_discount(50.00))
 # TODO 5 - Step 7: Show the quote in two columns with dollars to 2 decimals.
 # Include product, quantity, unit price, fulfillment, subtotal, discount,
 # delivery fee and final total. Keep this outside the button block.
+
+st.header("Your Order Quote")
+
+col1, col2 = st.columns(2)
+with col1:
+    st.subheader("Order Details")
+    st.write("Product:", product.title())
+    st.write("Quantity:", quantity)
+    st.write("Unit Price:", f"${unit_price:.2f}")
+    st.write("Fulfillment:", fulfillment)
+
+
+with col2:
+    st.subheader("Price Breakdown")
+    st.write("Subtotal:", f"${subtotal:.2f}")
+    st.write("Discount:", f"${discount_amount:.2f}")
+    st.write("Delivery Fee:", f"${delivery_fee:.2f}")
+    st.write("Final Total:", f"${total:.2f}")
+
 fulfillment = st.sidebar.selectbox(
     "Fulfillment",
     options=["Pickup", "Delivery"]
